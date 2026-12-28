@@ -146,4 +146,7 @@ const SNACKS = [
   { name: 'Apple and almonds', eat: { apple: 180, almond: 15 } },
 ];
 
+// Added on the workout days picked in the app. About half of a 600 calorie workout.
+const WORKOUT = { name: 'Workout extra: banana, Greek yogurt and granola', eat: { banana: 120, yogurt: 170, granola: 15 } };
+
 const PANTRY = ['Garlic', 'Ginger', 'Scotch bonnet', 'Tomato paste', 'Stock cubes, low salt', 'Curry powder', 'Thyme', 'Bay leaves', 'Chili powder', 'Cumin', 'Cinnamon', 'Limes and lemons', 'Soy sauce, low salt'];

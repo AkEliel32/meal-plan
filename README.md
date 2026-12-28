@@ -9,12 +9,20 @@ A phone app for a monthly meal plan for two, starting January 2027. It shows eac
 3. Open **Settings > Pages**. Under **Source**, choose **Deploy from a branch**, then `main` and `/ (root)`, and **Save**.
 4. After a minute or two the app is at `https://YOUR-USERNAME.github.io/meal-plan/`.
 
-Anyone with that address can open the page. Names, portion sizes and shopping ticks stay on each phone and are never uploaded.
+Anyone with that address can open the page. Names, weights, body details, portion sizes and shopping ticks stay on each phone and are never uploaded. Never type body details into these files.
 
 ## Put it on a phone
 
 - **iPhone:** open the address in Safari, tap Share, then **Add to Home Screen**.
 - **Android:** open it in Chrome, tap the menu, then **Add to Home screen** or **Install app**.
+
+## Set your goals
+
+Tap **Goals** in the app. Enter weight, goal, height, age and sex to see a calorie target and the portion size that fits it best. Tick workout days to add about 300 calories to those days and to the shopping list. Set it up the same way on both phones, so that both shopping lists match.
+
+## Track weight
+
+Open **Progress** and add a weight about once a month. It shows a chart, the change each month and the distance to the goal, and it updates the calorie target. Weights are saved only on that phone, so use **Copy backup** now and then. On iPhone, add the app to the Home Screen first and enter weights there, because Safari keeps its own separate copy.
 
 ## Add a new month
 

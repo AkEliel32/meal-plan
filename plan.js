@@ -54,9 +54,20 @@ function dayPlan(day, person) {
     meal('Dinner', DISHES[DINNER[day]], person.portion, DINNER[day]),
     meal('Fruit', { name: f[2], eat: { [f[0]]: f[1] } }),
   ];
+  if (person.workouts?.includes(d)) meals.splice(3, 0, meal('Workout day', WORKOUT));
   const total = {};
   for (const x of meals) for (const k in x.m) total[k] = (total[k] || 0) + x.m[k];
   return { day, meals, total };
+}
+
+// Daily calorie target from the Mifflin-St Jeor formula, for someone who mainly walks (x 1.375).
+// Aims about 500 below what the body burns, roughly 1 lb a week. Workout days add their extra on top.
+function target(p) {
+  const kg = p.weight / 2.2046, cm = p.height * 2.54;
+  if (!(kg > 30 && cm > 120 && p.age >= 18 && p.sex)) return null;
+  const burn = (10 * kg + 6.25 * cm - 5 * p.age + (p.sex === 'm' ? 5 : -161)) * 1.375;
+  const low = p.goal && p.goal / 2.2046 / (cm / 100) ** 2 < 18.5, lose = p.goal && p.goal < p.weight && !low;
+  return { burn, low, lose, kcal: lose ? Math.max(burn - 500, p.sex === 'm' ? 1500 : 1200) : burn };
 }
 
 function todo(day, people) {
